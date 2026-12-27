@@ -1,0 +1,42 @@
+{
+  "receptor_lists_with_order_changes": 0,
+  "normalization_byte_identical": false,
+  "inputs": {
+    "training.tsv": "f11083ddee104c36a028e6012710a2a46b02986e95c23630979321b97801c145",
+    "evidence.tsv": "655152048ac41aa721770d22c2b672342f1512c20bdc1518e2941b9c7dcb2e6c",
+    "paper_inputs.npz": "302e1a2d9cba490c68ea038b2c3d7005ca5ada86f91df4475828782d66f51d82"
+  },
+  "exact": false,
+  "normalization_equal": true,
+  "seeds": {
+    "57": {
+      "tensors": 12,
+      "max_abs_parameter_error": 2.394057810306549e-05,
+      "byte_identical": false,
+      "max_abs_logit_error": 8.81776213645935e-05
+    },
+    "107": {
+      "tensors": 12,
+      "max_abs_parameter_error": 2.0349398255348206e-06,
+      "byte_identical": false,
+      "max_abs_logit_error": 1.9073486328125e-05
+    },
+    "157": {
+      "tensors": 12,
+      "max_abs_parameter_error": 7.1711838245391846e-06,
+      "byte_identical": false,
+      "max_abs_logit_error": 0.00014400482177734375
+    }
+  },
+  "training_pairs": 14317,
+  "receptors": 273,
+  "ligands": 564,
+  "ensemble_max_abs_logit_error": 5.14984130859375e-05,
+  "platform": "Windows",
+  "machine": "AMD64",
+  "python": "3.12.13",
+  "torch": "2.5.1+cpu",
+  "numpy": "2.2.6",
+  "cpu": "AVX2",
+  "threads": 2
+}

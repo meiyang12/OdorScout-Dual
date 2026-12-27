@@ -1,0 +1,2021 @@
+{
+  "007c3283d55dc7045efca1631515a10b2f16340136a5cf87522b6f8e8432a97d": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or120",
+    "species": "Locusta migratoria"
+  },
+  "0090c0af9e09941c354c4855c7d4efa3ae23716658f4ddfc950c7a75cec43d7f": {
+    "dois": [
+      "10.1021/acs.jafc.3c05368"
+    ],
+    "name": "Or21-2",
+    "species": "Helicoverpa armigera"
+  },
+  "012a318cd4393db0d467c5236315eb9bb6e010dd4c5a38ff14414842b4e0508a": {
+    "dois": [
+      "10.1016/j.jinsphys.2019.103986"
+    ],
+    "name": "AlucOR4",
+    "species": "Apolygus lucorum"
+  },
+  "019090a3c3dfbbe8337f0105549e002ef0278be92280134548f90295bcbefde4": {
+    "dois": [
+      "10.1016/j.cris.2024.100072"
+    ],
+    "name": "PficOR08|PficOR8",
+    "species": "Planococcus ficus"
+  },
+  "01bf0b5709d9999762ba88a4bc0e58ba6495d174d15325d262bfb9a54dc1b50a": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or50",
+    "species": "Helicoverpa armigera"
+  },
+  "01efa92d2c4f7ed3cf32a15ad6bc42b17d2521d9467e7a5a1078bd9712f2f168": {
+    "dois": [
+      "10.1016/j.ibmb.2021.103708"
+    ],
+    "name": "EposOR6",
+    "species": "Epiphyas postvittana"
+  },
+  "0390ceb9abd4dbe1e9a2c69b7b31f059003af9e95c712c0c9db4c2198297ebff": {
+    "dois": [
+      "10.1186/s12915-020-00946-6"
+    ],
+    "name": "Or46",
+    "species": "Ips typographus"
+  },
+  "046861f24de01785e27f237684bf938be44c49c1e5ba744f47e65765e1e9baa6": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or67",
+    "species": "Locusta migratoria"
+  },
+  "0582f287805036a0ccd25090cf69c2090a39f59c44aef904f0d8cd177d56651b": {
+    "dois": [
+      "10.1111/1744-7917.13296"
+    ],
+    "name": "HarmOR41",
+    "species": "Helicoverpa armigera"
+  },
+  "05cf1282aa0c4df20e8f766ea0fc02ccd7d78cace192854156ec7af37e52789e": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or19",
+    "species": "Helicoverpa armigera"
+  },
+  "074e1c348e4418e3f186551fcce1d5382957c8be71bffa7ad13fff01e2b292f1": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or2",
+    "species": "Chilo suppressalis"
+  },
+  "08ef4201b23cce02822bbe494e76b8a93c024a5d356a851b51fee8b60ad03a0d": {
+    "dois": [
+      "10.1016/j.neuron.2005.04.007",
+      "10.1016/j.neuron.2008.06.010",
+      "10.1016/j.neuron.2018.12.030",
+      "10.1073/pnas.1306976110",
+      "10.1523/JNEUROSCI.6254-10.2011"
+    ],
+    "name": "Or59a",
+    "species": "Drosophila melanogaster"
+  },
+  "0ace40b28098ef20a549ba92e4bd89a7a4944024ca8b7499ba8ff678c8e95a51": {
+    "dois": [
+      "10.1186/s12915-024-02066-x"
+    ],
+    "name": "Or36",
+    "species": "Ips typographus"
+  },
+  "0b739ef507c231af1bf5d8f8431d7eb1eb3608ca426c043c4304ac27aeaf8f8c": {
+    "dois": [
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050",
+      "10.1016/j.neuron.2008.06.010",
+      "10.1073/pnas.1306976110",
+      "10.1371/journal.pgen.1008005",
+      "10.1523/JNEUROSCI.6254-10.2011"
+    ],
+    "name": "Or7a",
+    "species": "Drosophila melanogaster"
+  },
+  "0c8a41f9e19eee46f5fd2be6ecca777655535d1fcd410c9760313f35a9532e27": {
+    "dois": [
+      "10.1021/acs.jafc.3c05368"
+    ],
+    "name": "Or21-2",
+    "species": "Helicoverpa assulta"
+  },
+  "0d89a138cefe82482fe1487af00596a036ec7d8354643e400990e22f7950ac37": {
+    "dois": [
+      "10.1007/s10886-020-01196-0"
+    ],
+    "name": "OnubOR3 [E]",
+    "species": "Ostrinia nubilalis"
+  },
+  "0e6bf264d086bcd00fb1762f9fea474fb82845c5eda4d75da1acb20bb0f32f9a": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or67",
+    "species": "Helicoverpa armigera"
+  },
+  "0ea8f9fc8d1c31fd9186b61737babfe662538a29065878a882b6f2cf004cf69c": {
+    "dois": [
+      "10.1016/S0896-6273(03)00094-1",
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050",
+      "10.1016/j.neuron.2008.06.010",
+      "10.1073/pnas.1306976110",
+      "10.1523/JNEUROSCI.6254-10.2011"
+    ],
+    "name": "Or47a",
+    "species": "Drosophila melanogaster"
+  },
+  "0fb7312e3da0874c08886a38ea5710a5f5c76f3198dcb41d36829dce512aaff5": {
+    "dois": [
+      "10.1111/1744-7917.13296"
+    ],
+    "name": "MsexOR30",
+    "species": "Manduca sexta"
+  },
+  "10681870c847e0b6618436b499625b06501601266ad4f758e44144530cf03587": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or42",
+    "species": "Helicoverpa armigera"
+  },
+  "10c41b3f86cb9ea9291a5ee992a5dcb1c736d2286d1284e85926016a3f8b22b7": {
+    "dois": [
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050"
+    ],
+    "name": "Or98a",
+    "species": "Drosophila melanogaster"
+  },
+  "1134c5dd1428e29addfacdd5843c31a91b3d207f62c80afe49a4aa6d5eb2537c": {
+    "dois": [
+      "10.1021/acs.jafc.5c04503"
+    ],
+    "name": "LstiOR3",
+    "species": "Loxostege sticticalis"
+  },
+  "12e5e220f3b85608c0f932fed61ebd615b7db1aafda8fff87f5441641b29858a": {
+    "dois": [
+      "10.1093/molbev/msx215"
+    ],
+    "name": "EsemOR5",
+    "species": "Eriocrania semipurpurella"
+  },
+  "133587f1ce64399eba23dcf549c76476fc308cadadadc9127c9d7a6ec1900d7b": {
+    "dois": [
+      "10.1186/s12915-020-00946-6"
+    ],
+    "name": "Or49",
+    "species": "Ips typographus"
+  },
+  "13e62963b6af777b2969674068e0c25eeaf09c9e1b2cd025a9c10101c10468c8": {
+    "dois": [
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050"
+    ],
+    "name": "Or23a",
+    "species": "Drosophila melanogaster"
+  },
+  "14063b644ebc69cbc4ad0e2d7b0d587d5a674004c5905d7be7baf4a88fedbe73": {
+    "dois": [
+      "10.3389/fphys.2020.00246"
+    ],
+    "name": "Or12",
+    "species": "Bactrocera minax"
+  },
+  "149fe0797d9428f168f3dec8c0ade3650b95a57969d42deac9e0284bdc556b9c": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or48",
+    "species": "Locusta migratoria"
+  },
+  "14be88e63b1c4f13c85fefb58c47e334e253328b30356c858de6f94ea95458ec": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or60",
+    "species": "Bombyx mori"
+  },
+  "16918603e7bd6509b910f84b65e878a104b44936a7df0f5383a37e0b79ff769d": {
+    "dois": [
+      "10.1186/s12915-020-00946-6"
+    ],
+    "name": "Or46",
+    "species": "Ips typographus"
+  },
+  "1715bf6677da833a0ce468a5d5b4046a3872f289508918d9e9d51e32aff0d3f7": {
+    "dois": [
+      "10.3389/fphys.2020.00176"
+    ],
+    "name": "OfurOR27",
+    "species": "Ostrinia furnacalis"
+  },
+  "17cffc7eee7960cc385bdc888cd9dea18fb1bd3622d993b52fd838b8c047dd79": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or5",
+    "species": "Locusta migratoria"
+  },
+  "1867e9ffd1d9f2e1c852f1711b1195adf63ab8d427a68b86cccdf526929daa52": {
+    "dois": [
+      "10.1073/pnas.1204661109"
+    ],
+    "name": "Or3",
+    "species": "Ostrinia nubilalis"
+  },
+  "19141c30a12e742cdbcb360d275be89109067623d4e5830d45b99596f7094a37": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or112",
+    "species": "Locusta migratoria"
+  },
+  "1a4c935704d575440c342aa0890f658818d38d23549ddb99959ee1a44bed82be": {
+    "dois": [
+      "10.1016/j.ibmb.2018.07.002"
+    ],
+    "name": "BdorOR82a",
+    "species": "Bactrocera dorsalis"
+  },
+  "1ab9cc1ae7c7bc581f5c512cc9826d2eebe4bbf89598eaf4abfe7f0e290d141c": {
+    "dois": [
+      "10.1016/j.ibmb.2013.05.009"
+    ],
+    "name": "SexiOR13",
+    "species": "Spodoptera exigua"
+  },
+  "1b2110608e6478d167f326c812f51e3b63c821b698c8666239600c5a23d3c5e1": {
+    "dois": [
+      "10.1021/acs.jafc.3c05368"
+    ],
+    "name": "Or35",
+    "species": "Helicoverpa assulta"
+  },
+  "1d40b1049ffe7c368ea7e2b40a759e8c70300e965f3ae6802bf71bd7b152d990": {
+    "dois": [
+      "10.1038/srep41105"
+    ],
+    "name": "CpomOR3",
+    "species": "Cydia pomonella"
+  },
+  "1d6f83ec7a8fc86d7605de5680b2296ffdff2c9df3f0ea424edf31c593b2276c": {
+    "dois": [
+      "10.1038/ncomms15709"
+    ],
+    "name": "Or19",
+    "species": "Spodoptera littoralis"
+  },
+  "1ee454950cef122ef48a996b2fa0d082a3a77390d37ef3445e1706f4d1ea3f0c": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or42",
+    "species": "Locusta migratoria"
+  },
+  "1f22e6ce1255777c348cff365eb10f375e8fa031bb1eb09cc9b7c96933f3c28c": {
+    "dois": [
+      "10.1111/1744-7917.13296"
+    ],
+    "name": "SfruOR51",
+    "species": "Spodoptera frugiperda"
+  },
+  "1f7698e33f9ff50c101e70dbe9ebca490a01bc63071dfdad785ecfaf1d72d7f7": {
+    "dois": [
+      "10.1073/pnas.1704647114"
+    ],
+    "name": "Or37",
+    "species": "Harpegnathos saltator"
+  },
+  "1fca0e3a9449c7ed528f4b924f06905305c9ca8580cd311ecb0ad51d14478e2a": {
+    "dois": [
+      "10.1007/s10886-020-01196-0"
+    ],
+    "name": "OnubOR6 [Z]",
+    "species": "Ostrinia nubilalis"
+  },
+  "200c8410a39eaacd059c46f665621b9dca3941d6e82ff2c4965c725694e056c4": {
+    "dois": [
+      "10.1073/pnas.1704647114"
+    ],
+    "name": "Or170",
+    "species": "Harpegnathos saltator"
+  },
+  "205030e14e0719c2dc28c30485e08e1c14e09b1aac3c9833a7706c2ec846c8f0": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or29",
+    "species": "Helicoverpa armigera"
+  },
+  "20598dafca3b423deae0069d4e19ec44d3e8ba08e02554a82414fb02980bdd8a": {
+    "dois": [
+      "10.1111/mec.16494"
+    ],
+    "name": "Or5",
+    "species": "Ips typographus"
+  },
+  "21dcb23200ecb6b296ae667e0f6863e9df540ca2a6b96e3100cd3772804aecf2": {
+    "dois": [
+      "10.1016/j.cub.2009.04.035"
+    ],
+    "name": "Or24",
+    "species": "Bombyx mori"
+  },
+  "22441b4e4d44b8863ee2590253349b9ee40b9cdcc4ee5c6d087daec64153526b": {
+    "dois": [
+      "10.1016/j.neuron.2018.12.030",
+      "10.1073/pnas.1306976110"
+    ],
+    "name": "Or22c",
+    "species": "Drosophila melanogaster"
+  },
+  "2247296f03b67fc45a65ed5b37e6807e8adc5590ab1307402483ebe33c0ffaf9": {
+    "dois": [
+      "10.1016/j.cub.2009.04.035"
+    ],
+    "name": "Or56",
+    "species": "Bombyx mori"
+  },
+  "22fd7b7a412f0ddffdd65058fe651eecb81922e9d6b8aa0d977030e6af6e3849": {
+    "dois": [
+      "10.1016/S0896-6273(03)00094-1",
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050"
+    ],
+    "name": "Or85b",
+    "species": "Drosophila melanogaster"
+  },
+  "236d5d6c14bb9f43f629f92c996420d77bae0018a7de075ea333ac1cacfacbab": {
+    "dois": [
+      "10.7150/ijbs.5.319"
+    ],
+    "name": "OlatOR1",
+    "species": "Ostrinia latipennis"
+  },
+  "23a9faad8b6a3db5957adc4ff30a29a6d4b8246a053a2006fe97077ed5205203": {
+    "dois": [
+      "10.1021/acs.jafc.4c09441"
+    ],
+    "name": "PabsOR8",
+    "species": "Phthorimaea absoluta"
+  },
+  "240842e4055f869b59e9f7d00d7a686fc55a80c9f711309eea08b87ed98e0f5f": {
+    "dois": [
+      "10.1038/ncomms15709"
+    ],
+    "name": "Or9",
+    "species": "Spodoptera littoralis"
+  },
+  "27dc1067eaaf0e22bfcb060341c0cd434b15533a40b96851445dff5b2b13eeae": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or43",
+    "species": "Helicoverpa armigera"
+  },
+  "293bb6d483cbde42751b036cb79cc7f6b711a16fe4423de518e33083f515bc8f": {
+    "dois": [
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050",
+      "10.1016/j.neuron.2008.06.010",
+      "10.1016/j.neuron.2018.12.030",
+      "10.1073/pnas.1306976110",
+      "10.1523/JNEUROSCI.6254-10.2011"
+    ],
+    "name": "Or33b",
+    "species": "Drosophila melanogaster"
+  },
+  "2a17b6029c98d625d58ff4cd770cc846cf07242b409ef7efe75a997aae13e99f": {
+    "dois": [
+      "10.1111/1744-7917.12725"
+    ],
+    "name": "GmolOR9",
+    "species": "Grapholita molesta"
+  },
+  "2ac7541b111f10af74c97fe67c459a3bc546db30cdad7af46ed932d0a857169b": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or94",
+    "species": "Locusta migratoria"
+  },
+  "2b1fb8d210f1a0295f60c877b4a7947a1dc4e05babf76d5ddb375514129b29c9": {
+    "dois": [
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050",
+      "10.1016/j.neuron.2008.06.010",
+      "10.1016/j.neuron.2018.12.030",
+      "10.1073/pnas.1306976110",
+      "10.1523/JNEUROSCI.6254-10.2011"
+    ],
+    "name": "Or35a",
+    "species": "Drosophila melanogaster"
+  },
+  "2bb8d2584ec9630ee20f107bae49f8499a126838b007117b6f70ce9ce7c76024": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or63",
+    "species": "Helicoverpa armigera"
+  },
+  "2c70718477d1356239715bce1c67148fe02aadc3bf59c92573c5edcbbe3b8d57": {
+    "dois": [
+      "10.1093/molbev/msaf164"
+    ],
+    "name": "Spal Or42a2",
+    "species": "Scaptomyza pallida"
+  },
+  "2c7f4244a7f74a274979955b589c1ff9793be7329baa3218db941726186cab81": {
+    "dois": [
+      "10.1016/j.neuron.2018.12.030"
+    ],
+    "name": "Or83a",
+    "species": "Drosophila melanogaster"
+  },
+  "2e0947507d746f9415bf2891d9e482dd559be8fd33478a62137b495501290516": {
+    "dois": [
+      "10.1186/s12915-024-02102-w"
+    ],
+    "name": "SfruOR36",
+    "species": "Spodoptera frugiperda"
+  },
+  "2e2854ec78184aa38f179632ccd03863da430cb2ddee0c4d1a499871c21a68f2": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or66",
+    "species": "Helicoverpa armigera"
+  },
+  "2e3f4c601e31b5a5db7893a8bab7633d23c2bd4ba13bd86f08656857295b8a3e": {
+    "dois": [
+      "10.3389/fphys.2018.00987"
+    ],
+    "name": "BdorOR88a",
+    "species": "Bactrocera dorsalis"
+  },
+  "2e7d9a03a32a5419d60bf342fb80958349f0bbc0cec22eef5e6b451b2fd06707": {
+    "dois": [
+      "10.1038/ncomms15709",
+      "10.3389/fevo.2015.00095"
+    ],
+    "name": "Or6",
+    "species": "Spodoptera littoralis"
+  },
+  "3332235be2140a73223f1abb049929d84b71b0d6984fb618cc976eb92b043dd1": {
+    "dois": [
+      "10.1016/j.cbpb.2019.110346"
+    ],
+    "name": "ZcucOR74a",
+    "species": "Zeugodacus cucurbitae"
+  },
+  "37bbe819ac3489603e4fd383a826f853338321e922f13d8a111c1bf84850db60": {
+    "dois": [
+      "10.1016/j.cub.2014.11.062",
+      "10.1016/j.neuron.2005.04.007",
+      "10.1016/j.neuron.2008.06.010",
+      "10.1016/j.neuron.2018.12.030",
+      "10.1073/pnas.1306976110"
+    ],
+    "name": "Or94b",
+    "species": "Drosophila melanogaster"
+  },
+  "3a466cb1457f5f836f3408c9965008d0d18cc1c5b7aa5cc9cdb09946ee345293": {
+    "dois": [
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050"
+    ],
+    "name": "Or9a",
+    "species": "Drosophila melanogaster"
+  },
+  "3adb050d130bd377ff642859771645a2a904efb0dfc9f1230226cc2ea1ff1885": {
+    "dois": [
+      "10.1016/j.pestbp.2024.106069"
+    ],
+    "name": "HcunOR14",
+    "species": "Hyphantria cunea"
+  },
+  "3adf5710b788467f16c730452bff707fa2ac01532e38f6a69d41d2ba87ef51ab": {
+    "dois": [
+      "10.1021/acs.jafc.3c05368",
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or35",
+    "species": "Helicoverpa armigera"
+  },
+  "3ba655b4bd7a3d244ab1a225492544874e16d31603d60d5090b46dd4352d6a6f": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or95",
+    "species": "Locusta migratoria"
+  },
+  "3c003bff7a64feca6c75caa346007db8ff3a8e5bd2b787309a9d7aa16d0d26ee": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or42",
+    "species": "Papilio xuthus"
+  },
+  "3d580a449d4424129a26eac4dbafa78929c786ba390de227765a73a0d9da8cfd": {
+    "dois": [
+      "10.1093/chemse/bju052"
+    ],
+    "name": "SlituOR16",
+    "species": "Spodoptera litura"
+  },
+  "3d9c676fa10d54ea0df60d643603631ddea4189485fe17c2656040871ed82e17": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or10",
+    "species": "Locusta migratoria"
+  },
+  "3f3a15d7e1bbd7773fce40efb6e70e8c823bccb350142be173223dac0cc1ab17": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or27",
+    "species": "Helicoverpa armigera"
+  },
+  "3f48302b315ebbf295837e823dde32119413bd2bc530e55c6f41db1657ab8209": {
+    "dois": [
+      "10.1016/j.cub.2020.08.047"
+    ],
+    "name": "Or35",
+    "species": "Plutella xylostella"
+  },
+  "41d0e6b11d0440784329858522f5e8a1688bde9f36af2ee7ab3e94946bcc1b22": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or42",
+    "species": "Danaus plexippus"
+  },
+  "43ac755ed4c9349f5c1f6c2ea04c059423ec6a678653ec67e7e52914c4ae355e": {
+    "dois": [
+      "10.1111/1744-7917.13099"
+    ],
+    "name": "CmedPR2",
+    "species": "Cnaphalocrocis medinalis"
+  },
+  "4508a877c48ea82bf6cc7a395a5dbf86583b888b39ce9ff30d87ae9d985a62bb": {
+    "dois": [
+      "10.1111/mec.16494"
+    ],
+    "name": "Or3",
+    "species": "Hylobius abietis"
+  },
+  "466e7931f2b4605cd7c9c777436a8e70a88e9a9f1f59b3c8f17bc2e472e1590c": {
+    "dois": [
+      "10.3389/fncel.2021.744401"
+    ],
+    "name": "Or49",
+    "species": "Ips typographus"
+  },
+  "467809296899b1bd893b8d4efd316d3153e07398fc0d62bd269265be66086c39": {
+    "dois": [
+      "10.1016/j.jare.2022.03.006"
+    ],
+    "name": "MmedOR49",
+    "species": "Microplitis mediator"
+  },
+  "469519d8e94fe4f46b5643c3f50a85518875844cb8acbf5424f08f53f2776599": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or57",
+    "species": "Locusta migratoria"
+  },
+  "46c2025be3e6717b2c4f38c8e327d0308576222df20b59d3a2d7c7e003538139": {
+    "dois": [
+      "10.1021/acs.jafc.4c09441"
+    ],
+    "name": "PabsOR4",
+    "species": "Phthorimaea absoluta"
+  },
+  "47ea5b1120f5b8465b15e3ed8199e1b818b86fa95997ec5290d2f663b1a97ba7": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or64",
+    "species": "Locusta migratoria"
+  },
+  "48037c37502bb2df5ef7915e42d3dfdb49faad2e6c27468ae882662ef8a4369b": {
+    "dois": [
+      "10.1021/acs.jafc.4c02737"
+    ],
+    "name": "MmedOR48",
+    "species": "Microplitis mediator"
+  },
+  "4a8f797d6bd437563fd129bc7af8abcf8f365c0b4bdb7aba42a24835288f0c05": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or60",
+    "species": "Grapholita molesta"
+  },
+  "4cf144cd46e4ce2244655badc179c0166ec098cdcbc5827b62872ff19bc3ef14": {
+    "dois": [
+      "10.1016/S0896-6273(03)00094-1",
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050"
+    ],
+    "name": "Or59b",
+    "species": "Drosophila melanogaster"
+  },
+  "4e1d4c6b6b123792a3f6bad5d08ee58274b357d4e52243efb52bfba54ad3693a": {
+    "dois": [
+      "10.1371/journal.pone.0008685"
+    ],
+    "name": "OnOr1/2",
+    "species": "Ostrinia nubilalis"
+  },
+  "4fcdb0410315721fc6297b9373ac0eceec9a287714f2c18703f8d522607b8b04": {
+    "dois": [
+      "10.1016/j.cub.2014.11.062",
+      "10.1016/j.neuron.2005.04.007",
+      "10.1016/j.neuron.2008.06.010",
+      "10.1073/pnas.1306976110",
+      "10.1523/JNEUROSCI.6254-10.2011"
+    ],
+    "name": "Or94a",
+    "species": "Drosophila melanogaster"
+  },
+  "507c7615f7d2d79de17e3343ccb2422e798ce55cab03cdd6490b2720a04bebb2": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or22",
+    "species": "Helicoverpa armigera"
+  },
+  "514c5f1ccd15492a72d5daef9056ad3b5dea437c2c8e9012c273da72105f1cc1": {
+    "dois": [
+      "10.1002/ps.70842"
+    ],
+    "name": "CsepOR1",
+    "species": "Coccinella septempunctata"
+  },
+  "51660943a14a2c442521c742f7ce38d91cbe55c3965c1c1105ae91dcff9d583f": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or55",
+    "species": "Locusta migratoria"
+  },
+  "53330ee56528d8006c9f5752c490c9721c98dc181f579569656c447f03d5fe20": {
+    "dois": [
+      "10.1038/ncomms15709"
+    ],
+    "name": "Or10",
+    "species": "Spodoptera littoralis"
+  },
+  "54042eaa26333373470a2a726b308187146d45bb5b8fd9af23603bf1ee6bbe88": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or61",
+    "species": "Locusta migratoria"
+  },
+  "5448361bce96253bda96e52e392d2029151d26f54d5eb99e8b454d46b000653b": {
+    "dois": [
+      "10.1016/j.neuron.2005.04.007",
+      "10.1016/j.neuron.2008.06.010",
+      "10.1016/j.neuron.2018.12.030",
+      "10.1073/pnas.1306976110",
+      "10.1523/JNEUROSCI.6254-10.2011"
+    ],
+    "name": "Or85c",
+    "species": "Drosophila melanogaster"
+  },
+  "54da7ff3e1bdce311455d9c07e5bdd9f74aef43d340e6d7d20506d2461be7189": {
+    "dois": [
+      "10.1016/j.jinsphys.2015.06.002"
+    ],
+    "name": "Or30",
+    "species": "Apolygus lucorum"
+  },
+  "5540457a15d868235f3d46c90ac8228dc756e4941d234d67c1d420658b799ca0": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or31",
+    "species": "Helicoverpa armigera"
+  },
+  "5635769a92675f8a75cf0c1a1778cf67475d76822d1a64895f56f6216490b297": {
+    "dois": [
+      "10.1016/j.neuron.2005.04.007",
+      "10.1016/j.neuron.2008.06.010",
+      "10.1016/j.neuron.2018.12.030",
+      "10.1073/pnas.1306976110",
+      "10.1523/JNEUROSCI.6254-10.2011"
+    ],
+    "name": "Or67b",
+    "species": "Drosophila melanogaster"
+  },
+  "587b60d358ce6d4566be8a8e108caf0c2fd776a56d53c5ed2f96c56289737add": {
+    "dois": [
+      "10.1016/j.cub.2023.12.057"
+    ],
+    "name": "HparOR30",
+    "species": "Holotrichia parallela"
+  },
+  "58fe0f25623ce720ceab62def489f2c87627edaa7d4d4c8db283cb96710cd278": {
+    "dois": [
+      "10.1186/s12915-020-00946-6"
+    ],
+    "name": "Or46",
+    "species": "Ips typographus"
+  },
+  "5939a3d92382ee416a7411d056c4653acf9f7d3b7584f835eb8f35c2976a09c6": {
+    "dois": [
+      "10.1038/ncomms15709"
+    ],
+    "name": "Or26",
+    "species": "Spodoptera littoralis"
+  },
+  "5be2a3a2a492d0eafd8aea9e870ffeb027804358ae8208ab647e5ed9481c2423": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or39",
+    "species": "Locusta migratoria"
+  },
+  "5c17735717d03ef312ad4a255ddb22fc7b6794663f527a010683954566edda57": {
+    "dois": [
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050",
+      "10.1073/pnas.151103998"
+    ],
+    "name": "Or43a",
+    "species": "Drosophila melanogaster"
+  },
+  "5e742b5f5f48dced5474324068213341d6cc1865dbc8e27513f4db0146bcc9e0": {
+    "dois": [
+      "10.1016/j.cub.2009.04.035"
+    ],
+    "name": "Or54",
+    "species": "Bombyx mori"
+  },
+  "5f010838b351f7b53d3d1e81d9627cb0a37fc49aded73bd82df9f811baa6b88e": {
+    "dois": [
+      "10.1016/j.ibmb.2009.12.011"
+    ],
+    "name": "OscaOR4",
+    "species": "Ostrinia scapulalis"
+  },
+  "6010fcace8953be6195df73c9a0bd4024d541b1f7cf79c4c4e75d5a76776787e": {
+    "dois": [
+      "10.1038/ncomms15709"
+    ],
+    "name": "Or27",
+    "species": "Spodoptera littoralis"
+  },
+  "609d08d1dc4e5d6424f111e66b262497babe8aa9e375f39fba8d2a138d42c2b9": {
+    "dois": [
+      "10.1021/acs.jafc.3c05368",
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or56",
+    "species": "Helicoverpa armigera"
+  },
+  "61d9f98f7799528b9804dfd2c58607d624f2cbf90e82ba94bc996c9d556e57b6": {
+    "dois": [
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050"
+    ],
+    "name": "Or19a",
+    "species": "Drosophila melanogaster"
+  },
+  "6237e2c06e4261a0cec9f3e3cc9fd5984571b448632bb2ea8096e4e4972a32be": {
+    "dois": [
+      "10.1016/S0896-6273(03)00094-1",
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050",
+      "10.1371/journal.pgen.1008005"
+    ],
+    "name": "Or10a",
+    "species": "Drosophila melanogaster"
+  },
+  "65d2b166ca036297f4bda3198759595a4d2306d0b9881602c855ebe15de27abd": {
+    "dois": [
+      "10.1111/imb.12096"
+    ],
+    "name": "SexiOR3",
+    "species": "Spodoptera exigua"
+  },
+  "68c7256b9dfd13dacd9b121aa55784eed2ec8f35cf1a97686d588d6661b0e87a": {
+    "dois": [
+      "10.1016/j.neuron.2008.06.010",
+      "10.1016/j.neuron.2018.12.030",
+      "10.1073/pnas.1306976110",
+      "10.1523/JNEUROSCI.6254-10.2011"
+    ],
+    "name": "Or13a",
+    "species": "Drosophila melanogaster"
+  },
+  "69859518e2b9a3a8682926bb5ea886c48e9935af786c39d579ff2ca87e7748ba": {
+    "dois": [
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050"
+    ],
+    "name": "Or85a",
+    "species": "Drosophila melanogaster"
+  },
+  "6bc046919c08ed658598c0347dce1f3c5faade1ef8079d8e489c740438298d7a": {
+    "dois": [
+      "10.1016/j.cub.2020.08.047"
+    ],
+    "name": "Or49",
+    "species": "Plutella xylostella"
+  },
+  "6bf08c9ae3fbccb1b9b49e68a9a2ae098faea4fc45e96d76d4b1197e8155c864": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or23",
+    "species": "Helicoverpa armigera"
+  },
+  "6bff031a8f3a71d8caf4e863991c92285e5028b4c2ab7b6c66e8f810918a7c37": {
+    "dois": [
+      "10.1111/1744-7917.13099"
+    ],
+    "name": "CmedPR3",
+    "species": "Cnaphalocrocis medinalis"
+  },
+  "6c20bba609c7c1e5af65ae54aaafd908dba02549c1c71c2df324376425e084df": {
+    "dois": [
+      "10.1021/acs.jafc.6c13851"
+    ],
+    "name": "RpadOR31",
+    "species": "Rhopalosiphum padi"
+  },
+  "6da8ed27ab5d874f7a757e0e6448da3e50ac594e1df15c7adce06c58c6f4dd14": {
+    "dois": [
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050"
+    ],
+    "name": "Or67a",
+    "species": "Drosophila melanogaster"
+  },
+  "6de2e1d2faf4d7d2ff3c7b91953dff0d7559fad069ddaf28d6eab59d9613f9a5": {
+    "dois": [
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050",
+      "10.1016/j.neuron.2008.06.010",
+      "10.1016/j.neuron.2018.12.030",
+      "10.1073/pnas.1306976110"
+    ],
+    "name": "Or82a",
+    "species": "Drosophila melanogaster"
+  },
+  "6e5094e9b94380a7c24b2f627bbd6058108486138f4e371a1a88abc752a072f6": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or60",
+    "species": "Locusta migratoria"
+  },
+  "70434bf719fe37e05b0fe8715ee91f0c00443bb2ba3c97d9544746c49bfe19a0": {
+    "dois": [
+      "10.1016/j.cub.2009.04.035"
+    ],
+    "name": "Or8",
+    "species": "Bombyx mori"
+  },
+  "70a2040e8bbe8dc967698904c0ef42d5ffdcb535a0072a8396b378af6701dfc6": {
+    "dois": [
+      "10.1038/ncomms15709"
+    ],
+    "name": "Or32",
+    "species": "Spodoptera littoralis"
+  },
+  "715b7aaca277f373b4039748873a2089254551190e1a4bb0aea2f5ec23fe7465": {
+    "dois": [
+      "10.1016/j.neuron.2005.04.007",
+      "10.1016/j.neuron.2008.06.010",
+      "10.1016/j.neuron.2018.12.030",
+      "10.1073/pnas.1306976110",
+      "10.1523/JNEUROSCI.6254-10.2011"
+    ],
+    "name": "Or45a",
+    "species": "Drosophila melanogaster"
+  },
+  "720ff8e307f08b67e22918b8ce71f095c77b157040ce04500ffc05d2a08e9c27": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or12",
+    "species": "Helicoverpa armigera"
+  },
+  "7311e3f7d01727502a03890fd643bb8d68f46c6e8cbf4dff228f581c59a2606c": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or10",
+    "species": "Helicoverpa armigera"
+  },
+  "738c0f027629105b580c0399a77391588c54ae7a41adddf1f1ff28ffe92cdb1d": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or51",
+    "species": "Locusta migratoria"
+  },
+  "788e0d12e0dac940c04309c9261ee9a468af6b6ea1614516001cf2f2f1140b57": {
+    "dois": [
+      "10.1016/S0896-6273(03)00094-1"
+    ],
+    "name": "Or92a",
+    "species": "Drosophila melanogaster"
+  },
+  "799108e1bd6e0a266e629fcc5cc600cc7c7b4a416aecd83f9be702d22ee4c03d": {
+    "dois": [
+      "10.3390/insects17101059"
+    ],
+    "name": "MsepOR42",
+    "species": "Mythimna separata"
+  },
+  "7bd8388d938d752ce203747c99bd956c5cd392a3df5a0932542c06736a40ff74": {
+    "dois": [
+      "10.1016/j.neuron.2005.04.007",
+      "10.1016/j.neuron.2008.06.010",
+      "10.1016/j.neuron.2018.12.030",
+      "10.1073/pnas.1306976110",
+      "10.1523/JNEUROSCI.6254-10.2011"
+    ],
+    "name": "Or45b",
+    "species": "Drosophila melanogaster"
+  },
+  "7c270ca1f0433ba0ec376de5a33e64682216b6593ec7191517c757f5997722b8": {
+    "dois": [
+      "10.1371/journal.pone.0062098"
+    ],
+    "name": "PxylOR4",
+    "species": "Plutella xylostella"
+  },
+  "7d7a9d9dbb903fc19afcec7b07a64920530caeefae683c0cbcb7971d8685b71a": {
+    "dois": [
+      "10.1016/j.jinsphys.2015.06.002"
+    ],
+    "name": "Or28",
+    "species": "Apolygus lucorum"
+  },
+  "7dd927cdbb3620e342a326118958450a1c68dfb68fe88374ffdf043c3f6aa896": {
+    "dois": [
+      "10.1038/s42003-025-09391-z"
+    ],
+    "name": "Or109",
+    "species": "Apis mellifera"
+  },
+  "7f1e129c011b3513bd0a61d6b60022c1d188db514c84bc45a9d33f9c099fdac1": {
+    "dois": [
+      "10.1016/j.ibmb.2019.103176"
+    ],
+    "name": "MsepOR3",
+    "species": "Mythimna separata"
+  },
+  "7f76a8e2041de102c6f2c909c158f33b72b0db4a5b9f8673bc63276242a730cc": {
+    "dois": [
+      "10.1093/molbev/msaf164"
+    ],
+    "name": "Sfla Or42a3",
+    "species": "Scaptomyza flava"
+  },
+  "7fe4543ed68caa83689b00e8cc94ff9156aacfc9a16f0ee37b498e34a0275df7": {
+    "dois": [
+      "10.1016/j.cub.2023.12.057"
+    ],
+    "name": "HparOR38",
+    "species": "Holotrichia parallela"
+  },
+  "80f6de7b10795b8cad8c86848e8d479e57cb0f25d0ee38694938972d95bd26b1": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or36",
+    "species": "Locusta migratoria"
+  },
+  "825bce7f647d2a012555503a02652d27e9a0aaecff6e09cdc65ffc6e1872670a": {
+    "dois": [
+      "10.1371/journal.pone.0041653"
+    ],
+    "name": "HvirOR13",
+    "species": "Heliothis virescens"
+  },
+  "827e08598aa9ea0e157372568521d1fc83c55219d2d32009751f0e51eaf11fa0": {
+    "dois": [
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050"
+    ],
+    "name": "Or67c",
+    "species": "Drosophila melanogaster"
+  },
+  "82eab170405f49813d271d116f11ebd60fb6fdaf7e4812376ee565bdcffbe6e9": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or52",
+    "species": "Locusta migratoria"
+  },
+  "838cfe2ce791de3777d78c2ce8ba6ac12b6fed43c18fff647a85675af2934e3a": {
+    "dois": [
+      "10.1016/j.ibmb.2018.06.002"
+    ],
+    "name": "Or8",
+    "species": "Lampronia capitella"
+  },
+  "854572f59b09059bbb513aca065bbdbf794f72c4d2d8344ccc0b57e2b9df91e4": {
+    "dois": [
+      "10.1021/acs.jafc.5c13085"
+    ],
+    "name": "HarmOr54",
+    "species": "Helicoverpa armigera"
+  },
+  "8730bc305f2d4bbaba18d1407b9f1195b7d8d01dc32d1acf8ed1e90d6edeafb6": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or126",
+    "species": "Locusta migratoria"
+  },
+  "875194e6ab1a618e9ce846ac0774dcaa34b4069fdbfa2d05680ff2b808513fa5": {
+    "dois": [
+      "10.1186/s12915-024-02102-w"
+    ],
+    "name": "MsepOR8",
+    "species": "Mythimna separata"
+  },
+  "88358f903d78f861e9ab8c8f6f21743ca8ce6b2cffe1faef740026825735a5b1": {
+    "dois": [
+      "10.3390/insects17101059"
+    ],
+    "name": "MsepOR29",
+    "species": "Mythimna separata"
+  },
+  "883e559b605ed7760438c77d8c9a339c3513f7db6f7fd1560a66a6001398d9f1": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or8",
+    "species": "Helicoverpa armigera"
+  },
+  "8850ad29ef8fe50af0385aed18c354d0dc453196664444944a98f002abc20228": {
+    "dois": [
+      "10.1002/ps.5682"
+    ],
+    "name": "AlucOR80",
+    "species": "Apolygus lucorum"
+  },
+  "88e5e3b7c757e3f1dc63a354d51fdbb9654debfa24e44c0008c06d5579bcf532": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or36",
+    "species": "Helicoverpa armigera"
+  },
+  "89fabc76b2490e3d85291daa66559040e66b0de8b1f4547a2664fae37aff3330": {
+    "dois": [
+      "10.1016/j.pestbp.2024.106069"
+    ],
+    "name": "HcunOR10",
+    "species": "Hyphantria cunea"
+  },
+  "8a3d820fa719906eb70b53a31944e678c161e8d2e92dade188c503d5a76ab903": {
+    "dois": [
+      "10.1016/j.ibmb.2018.06.002"
+    ],
+    "name": "Or7",
+    "species": "Lampronia capitella"
+  },
+  "8c0344c2b153b22e1904288424c72832e64e58e0a2fb014e5b95ca450b1eb861": {
+    "dois": [
+      "10.1016/j.cub.2023.12.057"
+    ],
+    "name": "HparOR41",
+    "species": "Holotrichia parallela"
+  },
+  "8d1d527120bae089dbb8b6e9e6ef5ec7a87a70e7927441007db39f1e918196b3": {
+    "dois": [
+      "10.1038/srep41105"
+    ],
+    "name": "CpomOR6a",
+    "species": "Cydia pomonella"
+  },
+  "91aa3341f865970171eb78083ec43631bf353e82adf8905677fc48d138d6d7cf": {
+    "dois": [
+      "10.1016/j.ibmb.2009.12.011"
+    ],
+    "name": "OscaOR3",
+    "species": "Ostrinia scapulalis"
+  },
+  "92e4954d446e84a3fe4e1a3d45b41d619d81d1077b1c478507cf5829bbe032a0": {
+    "dois": [
+      "10.1093/molbev/msab218"
+    ],
+    "name": "Or29",
+    "species": "Ips typographus"
+  },
+  "939d971d61603b16549b2505a96941e57bbbc89a75af38fab860f1a1b6d1a5f0": {
+    "dois": [
+      "10.1016/j.neuron.2005.04.007",
+      "10.1016/j.neuron.2008.06.010",
+      "10.1016/j.neuron.2018.12.030",
+      "10.1073/pnas.1306976110",
+      "10.1523/JNEUROSCI.6254-10.2011"
+    ],
+    "name": "Or42a",
+    "species": "Drosophila melanogaster"
+  },
+  "93f1286581c78f09d36611eb0785fecbd87d589a31e3b628ca093e709d2c0967": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or40",
+    "species": "Helicoverpa armigera"
+  },
+  "965d451acbdc25a915141fad676c66ed79b4c99693c88ee33f2d550563df17a1": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or49b-like2",
+    "species": "Pieris rapae"
+  },
+  "96d1ebb61274b28291502625ce936909ee366ede068d7da7dae0b177a6566e9a": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or59",
+    "species": "Helicoverpa armigera"
+  },
+  "991320e1876bc6d611d109cd730325d70aecac144b4e05ba8022c6632a26da41": {
+    "dois": [
+      "10.1016/j.ibmb.2012.03.007"
+    ],
+    "name": "McOr5",
+    "species": "Megacyllene caryae"
+  },
+  "9cda88e11d69edf0d16bcab6d7479b6cc1406d96609de602172475abfc82b170": {
+    "dois": [
+      "10.1016/j.cub.2009.04.035"
+    ],
+    "name": "Or29",
+    "species": "Bombyx mori"
+  },
+  "9f4463d0a37fd4827c0a2c3acaf8a8ca2beb9545c05c45affd591056af442c9c": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or118",
+    "species": "Locusta migratoria"
+  },
+  "9ffc9a4f260617f0a356305c3a0f357a9afa5161d47d4b07b423867edb983bfa": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or46",
+    "species": "Locusta migratoria"
+  },
+  "a0c6e73335148f0cd96ee795fcd8ccd7e56a0a082ffefd6f606d055acc98bd12": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or1",
+    "species": "Locusta migratoria"
+  },
+  "a175cd10a19d98f0f71f9e46540d8a057984b840114b4ba9ec3a2496c9ac40d6": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or130",
+    "species": "Locusta migratoria"
+  },
+  "a2cfcf42512ef581f4e7cb69423b15ea443d828ac3d8722d437c402d8efe125d": {
+    "dois": [
+      "10.1038/ncomms15709",
+      "10.3389/fnmol.2023.1182361"
+    ],
+    "name": "Or29",
+    "species": "Spodoptera littoralis"
+  },
+  "a48769ad713ef94d3e8ab6a2199e73f307ebff6635d430d5b23bc54952a4c5c5": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or107",
+    "species": "Locusta migratoria"
+  },
+  "a4cdff32cfedf3a3531c9aebe638493148488e4a097933e26b4b5126770bfff2": {
+    "dois": [
+      "10.1021/acs.jafc.5c11833"
+    ],
+    "name": "NlugOR36",
+    "species": "Nilaparvata lugens"
+  },
+  "a5a1e9f8ce811a7628909b5d914711ee4ca404eda6b1929fb3d8f4cc5182aea0": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or75",
+    "species": "Locusta migratoria"
+  },
+  "a5bb481197a044f3b4faa38a1fd7da267cb3cb2acea1965b1c3d755f7f4fe35f": {
+    "dois": [
+      "10.1073/pnas.1704647114"
+    ],
+    "name": "Or35",
+    "species": "Harpegnathos saltator"
+  },
+  "a7b8f43c7c4700fd008fbc0492dd1ba7a70d30de9112c6d063cb58daee6f8d91": {
+    "dois": [
+      "10.1016/j.ibmb.2018.11.006"
+    ],
+    "name": "HassOR23",
+    "species": "Helicoverpa assulta"
+  },
+  "a7ef0b193a85682be715f9d3f09c3fb5038673c95a569ea9b09d3a224b402ca7": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or58",
+    "species": "Locusta migratoria"
+  },
+  "a807fa758b34fa1d4c53bf27d4b5efe3af738c2d618a642ce5eeccebf49b88c4": {
+    "dois": [
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050"
+    ],
+    "name": "Or43b",
+    "species": "Drosophila melanogaster"
+  },
+  "a814a25d3377f54ef5a41f91d0ca39aa198ccadb6a587cdb42f56ee5c87e5470": {
+    "dois": [
+      "10.1111/mec.16494"
+    ],
+    "name": "Or6",
+    "species": "Ips typographus"
+  },
+  "a98657f813718b9af2a4beb20b786db088110d7533c571b620a57c55d7038431": {
+    "dois": [
+      "10.1016/j.cub.2023.12.057"
+    ],
+    "name": "HparOR1",
+    "species": "Holotrichia parallela"
+  },
+  "ac07e86be5774d4b637f5727da952c0c55349cf094489e6766b2a0631f58c9f9": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or48",
+    "species": "Helicoverpa armigera"
+  },
+  "ac524bbb00a87b7689f6f80f49cf91397416b2638cb8807b312d6f123613e35e": {
+    "dois": [
+      "10.1016/j.pestbp.2024.106069"
+    ],
+    "name": "HcunOR15",
+    "species": "Hyphantria cunea"
+  },
+  "ac6e5a28781c2e788310cf46ddbb00790809b02fcb2db1ebd79237aed130a715": {
+    "dois": [
+      "10.1186/s12915-020-00946-6"
+    ],
+    "name": "Or46",
+    "species": "Ips typographus"
+  },
+  "adc21f3ec47bf6978d52f12a69fde1159340fd064875e23a5fb4329d32695950": {
+    "dois": [
+      "10.1093/molbev/msab218"
+    ],
+    "name": "Or28",
+    "species": "Ips typographus"
+  },
+  "ae26e89a1e329b373269e1dc239c5f9a8c6847b539ad53b9560900620786bac6": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or42",
+    "species": "Vanessa tameamea"
+  },
+  "aec283ade9d6bdedba9f2145f8109c1291cd4a33d90432cbf1a6a3e781e831d7": {
+    "dois": [
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050"
+    ],
+    "name": "Or85f",
+    "species": "Drosophila melanogaster"
+  },
+  "af9fe938538566f38aadb15f3211624abe287250d5b950dc705c473976726a31": {
+    "dois": [
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050"
+    ],
+    "name": "Or88a",
+    "species": "Drosophila melanogaster"
+  },
+  "b1324106229079ae3d16f69447333be9aa180c9bee2e52d4e5690aa73b9ea832": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or26",
+    "species": "Helicoverpa armigera"
+  },
+  "b1b6975765d4fafa15944dc0c63cd2f0aa3200de91cfd76c5b03a43c2b2b91b7": {
+    "dois": [
+      "10.1371/journal.pgen.1002930"
+    ],
+    "name": "CfOr263",
+    "species": "Camponotus floridanus"
+  },
+  "b26d9591393d703780a1e72e9f45abd6d3827fe763c6c9114ff965d748676319": {
+    "dois": [
+      "10.1038/ncomms15709"
+    ],
+    "name": "Or28",
+    "species": "Spodoptera littoralis"
+  },
+  "b39cf352a070456abba87540e84ad6b452a8c573c8d8ac0afb84e7da37bc6d1a": {
+    "dois": [
+      "10.1016/j.neuron.2005.04.007"
+    ],
+    "name": "Or49a",
+    "species": "Drosophila melanogaster"
+  },
+  "b7f1101b1c7b186ac9412e6728a296de8fb6223127e00b835e4d0a03c5d2317f": {
+    "dois": [
+      "10.1073/pnas.1204661109"
+    ],
+    "name": "Or3",
+    "species": "Ostrinia nubilalis"
+  },
+  "b8a7550f33518c9f7f8010b2a89c8918529194bda22439524ffbc9e0653eefda": {
+    "dois": [
+      "10.1016/j.cub.2009.04.035"
+    ],
+    "name": "Or42",
+    "species": "Bombyx mori"
+  },
+  "b9deeb9d59e74a0accfadfb43423fd1d8a1f61fa3abab0852bd810b156ccda90": {
+    "dois": [
+      "10.1093/molbev/msaf164"
+    ],
+    "name": "Sfla Or42a2",
+    "species": "Scaptomyza flava"
+  },
+  "bbf46051e9e36a6b6d87aaa21f4b209721369add909c170b48611fdfbe36f102": {
+    "dois": [
+      "10.1371/journal.pone.0077345"
+    ],
+    "name": "AsegOR1",
+    "species": "Agrotis segetum"
+  },
+  "bc1a44397015e5c41a9c24f2e0d362f3a72d71d9312f090e8149c3bd122e677a": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or90",
+    "species": "Locusta migratoria"
+  },
+  "bc47a42e6f71109bc36b8a40c6dece499c826dcec0d35fcad4a1b523ad2b1d87": {
+    "dois": [
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050"
+    ],
+    "name": "Or49b",
+    "species": "Drosophila melanogaster"
+  },
+  "bc75d7e9e7ea1e5490cf55ad73404deee0e580939c2b16aa2cafc207aef740f8": {
+    "dois": [
+      "10.1111/1744-7917.13296"
+    ],
+    "name": "OfurOR13",
+    "species": "Ostrinia furnacalis"
+  },
+  "bd5137e9b37f45b1fb3749b40138685e848898fc20f998f01127a55511505557": {
+    "dois": [
+      "10.3389/fncel.2021.744401"
+    ],
+    "name": "Or29",
+    "species": "Ips typographus"
+  },
+  "be2731edf7a945de58ad0aaf22337d3297ed594a7a4de5ea14b910b554df1be7": {
+    "dois": [
+      "10.3390/insects15080564"
+    ],
+    "name": "Or40",
+    "species": "Spodoptera frugiperda"
+  },
+  "beb1a66fa9c6daa2b23cead2dac03f1ca3895961b43c4fe3a7875db181178317": {
+    "dois": [
+      "10.1038/ncomms15709"
+    ],
+    "name": "Or36",
+    "species": "Spodoptera littoralis"
+  },
+  "bf856256c063c9e3d7b181a6d9fc9482a6d3a1ac86ce699a0f496da5e773a3bc": {
+    "dois": [
+      "10.3389/fncel.2021.744401"
+    ],
+    "name": "Or25",
+    "species": "Ips typographus"
+  },
+  "bf935d99a8fcbafbe6939cd0a80a6b8805864ed4627d69e5d6cb9771bed13230": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or124",
+    "species": "Locusta migratoria"
+  },
+  "c0d487467a990d5e0389a5f0fdc3fb6ca56c9b1cfd1aab0de82652f39e80f301": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or24",
+    "species": "Locusta migratoria"
+  },
+  "c0fd410e45904ad4d1ba9239044108a42119cf3fb055974f8d52971bfafe1e40": {
+    "dois": [
+      "10.1021/acs.jafc.3c05368",
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or55",
+    "species": "Helicoverpa armigera"
+  },
+  "c23908ab994e64862c0b2bc26c54df852b08b210052b5e3b2c48d08be53bc459": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or123",
+    "species": "Locusta migratoria"
+  },
+  "c28fe451bc06f095cb3306e3aee28b77d2f9c4a3babbe5ac0240188168804fee": {
+    "dois": [
+      "10.1111/1744-7917.13296"
+    ],
+    "name": "MsepOR46",
+    "species": "Mythimna separata"
+  },
+  "c31b054c99f734f19070746477cb629f28bf025a262fdd563b7770b01dd67fbe": {
+    "dois": [
+      "10.1093/molbev/msaf164"
+    ],
+    "name": "Sfla Or42a4",
+    "species": "Scaptomyza flava"
+  },
+  "c3365a4cb9e64efb8c70c147f44ab0dccfd89f986f9852fe5060320f58bee804": {
+    "dois": [
+      "10.1093/chemse/bjp010"
+    ],
+    "name": "EpOR1",
+    "species": "Epiphyas postvittana"
+  },
+  "c6177e624a98d88a71ad7abd24303ababb504371418714e7935d368b36831357": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or47",
+    "species": "Locusta migratoria"
+  },
+  "c73b19590449949eaee59aee1052e85e29deedffdc06885717815e193eb4eb6f": {
+    "dois": [
+      "10.1016/j.cbpb.2019.110346"
+    ],
+    "name": "BlatOR74a",
+    "species": "Bactrocera latifrons"
+  },
+  "c7424ccc54d5144d9e1d7cd89bf038679a3746839720b41d0dc710c85b98b32c": {
+    "dois": [
+      "10.7150/ijbs.5.745"
+    ],
+    "name": "ApolOR1",
+    "species": "Antheraea polyphemus"
+  },
+  "c7a24d1a7f77d50a55a14497033ae34450825da72f50afd0d7bcae9b0d1e5315": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or52",
+    "species": "Helicoverpa armigera"
+  },
+  "c89ca0b7b3d3db47837e5b26fc133d3b37be324614ee67c20b6072598fff0224": {
+    "dois": [
+      "10.1002/ps.70785"
+    ],
+    "name": "LoryOR24",
+    "species": "Lissorhoptrus oryzophilus"
+  },
+  "c9e21fb5d914d762b84f1d537d276b0b116d2b964ad300e1dcc1963dc496817e": {
+    "dois": [
+      "10.1016/j.jinsphys.2026.105025",
+      "10.1073/pnas.0407596101",
+      "10.1093/chemse/bjj059"
+    ],
+    "name": "BmOR-1|BmOR1",
+    "species": "Bombyx mori"
+  },
+  "ca6e75c9b89deeaf3a5e9409adaca01e87b71f602a80ffc77dfa9b58e8a0596b": {
+    "dois": [
+      "10.1038/srep18576"
+    ],
+    "name": "ObruOR1",
+    "species": "Operophtera brumata"
+  },
+  "ca86a28cdbb8285712b5db7492c9cdf3c5cf642f4f3f9664290ced7b438df6f1": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or62",
+    "species": "Locusta migratoria"
+  },
+  "caf8eec679cadf0aa84cd42e3c94e2dde45e4cef2b726d7c4ac466f2b3017aa5": {
+    "dois": [
+      "10.1021/acs.jafc.3c05368"
+    ],
+    "name": "Or55",
+    "species": "Helicoverpa assulta"
+  },
+  "cbacc8cc46e2288f02ae819ce6c8568736ebea7981cf06c194866d8695a55579": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or3",
+    "species": "Helicoverpa armigera"
+  },
+  "cbc1ff1862cd0b47484f43daf1a80e77e2fe6729167ff3a87e11ed64ec632119": {
+    "dois": [
+      "10.1021/acs.jafc.4c09441"
+    ],
+    "name": "PabsOR17",
+    "species": "Phthorimaea absoluta"
+  },
+  "cc239fe9e23ec5d95396bf98851530208905fef107ae3d0c91e847e17d19e6df": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or68",
+    "species": "Locusta migratoria"
+  },
+  "cdcc9c37dedea9585d8db80c92992275c2e065698267eb8835f91e41656402a8": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or20",
+    "species": "Locusta migratoria"
+  },
+  "ce0b76a13d457465b38241f0fafa4b202203c219fd641250fb6de04599f32da2": {
+    "dois": [
+      "10.1016/j.jia.2026.03.012"
+    ],
+    "name": "SfruOR37",
+    "species": "Spodoptera frugiperda"
+  },
+  "ce20bf3911f7e2df41e71e22024365f30b6a2aa2905e2034b398fbd57f3daab0": {
+    "dois": [
+      "10.1093/molbev/msab218"
+    ],
+    "name": "Or27",
+    "species": "Ips typographus"
+  },
+  "ce38bbedd4a9c604a5d3025cb412b6cd60ed39f4dccfb8e218d859577c18c745": {
+    "dois": [
+      "10.1016/j.pestbp.2024.106069"
+    ],
+    "name": "HcunOR47",
+    "species": "Hyphantria cunea"
+  },
+  "ce7c74d32634e5da1717ae43eb8a9458687f4938e37db0de04f414eb122ae9c5": {
+    "dois": [
+      "10.1038/ncomms15709",
+      "10.7554/elife.49826"
+    ],
+    "name": "Or5",
+    "species": "Spodoptera littoralis"
+  },
+  "ce9e279a05efbe7b27bb8116c2c26febe9f89dd0d6217cab63234c21fbef91c6": {
+    "dois": [
+      "10.1007/s10886-025-01579-1"
+    ],
+    "name": "CpomOR22",
+    "species": "Cydia pomonella"
+  },
+  "cee28adb79d5764c1974f26d4e98b9f47622cb648dd9880e0a50dfcdec64068e": {
+    "dois": [
+      "10.1038/ncomms15709"
+    ],
+    "name": "Or21",
+    "species": "Spodoptera littoralis"
+  },
+  "cf779692a323ba1dca9233b7be342ba278830b8b34735dd29d5edb26554bc509": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or110",
+    "species": "Locusta migratoria"
+  },
+  "d168cf43363cec1c55c89073be451cf94fd6510b8a185c3aad4dd9de790bbb4b": {
+    "dois": [
+      "10.1111/mec.16494"
+    ],
+    "name": "Or4",
+    "species": "Hylobius abietis"
+  },
+  "d239e7d901456a4e3abd4b5a0ac717c38ffbb2256e7ba70a3460f93f4e9e672e": {
+    "dois": [
+      "10.1016/j.ibmb.2021.103621"
+    ],
+    "name": "AlinOR4",
+    "species": "Adelphocoris lineolatus"
+  },
+  "d45b7524f50546b5bf9200ddd3f21461a97ec016bd687e8aec5c9ef46a085d85": {
+    "dois": [
+      "10.1111/mec.70504"
+    ],
+    "name": "RpalOR32",
+    "species": "Rhynchophorus palmarum"
+  },
+  "d4ae1a5b90258ded2612f37816962c69ed84fc05e83ac1f1b6936dd14f73995f": {
+    "dois": [
+      "10.1371/journal.pone.0062098"
+    ],
+    "name": "PxylOR1",
+    "species": "Plutella xylostella"
+  },
+  "d54480739c6b018acd6ebc8764c27603ad570be22689db65a613fd38be4297cc": {
+    "dois": [
+      "10.1016/j.neuron.2005.01.025"
+    ],
+    "name": "Or33c",
+    "species": "Drosophila melanogaster"
+  },
+  "d5a884597c5378da8e18e7c0f35454f378c8d32f050e47e851477f0ea51171a7": {
+    "dois": [
+      "10.1371/journal.pone.0008685"
+    ],
+    "name": "OnOr5/2",
+    "species": "Ostrinia nubilalis"
+  },
+  "d759c23542c0ad6167ca4fd857eaff1bbeca95e55d447c3f9fb1819903afea3e": {
+    "dois": [
+      "10.1021/acs.jafc.9b07305"
+    ],
+    "name": "GmolOR12",
+    "species": "Grapholita molesta"
+  },
+  "d812204ffa69a3ec3df15e3d697babcc34543e86ac14762e09b4aa741e69d197": {
+    "dois": [
+      "10.1016/j.neuron.2005.04.007",
+      "10.1016/j.neuron.2008.06.010",
+      "10.1016/j.neuron.2018.12.030",
+      "10.1073/pnas.1306976110"
+    ],
+    "name": "Or30a",
+    "species": "Drosophila melanogaster"
+  },
+  "d86f5fa1929f4a67baf914f8d2f08a410bd21bc86fb24344469e91901749527a": {
+    "dois": [
+      "10.1016/j.cub.2009.04.035"
+    ],
+    "name": "Or63",
+    "species": "Bombyx mori"
+  },
+  "d89e791f88b3feb1b6f4444f349a53386827b165aeec03a3af88b23624e82b17": {
+    "dois": [
+      "10.1016/j.ibmb.2021.103554"
+    ],
+    "name": "HarmOR13",
+    "species": "Helicoverpa armigera"
+  },
+  "d8aa7531418c2738f80fe5a20ba629bc4411b298fcabd0450b6c6d8da5c8eae5": {
+    "dois": [
+      "10.1021/acs.jafc.0c00333"
+    ],
+    "name": "HparOR27",
+    "species": "Holotrichia parallela"
+  },
+  "da9be541a11f63d4f01792c30f0fbd8c4e786d90a5c16306604a6a6956c358d3": {
+    "dois": [
+      "10.1038/ncomms15709"
+    ],
+    "name": "Or13",
+    "species": "Spodoptera littoralis"
+  },
+  "dbbcc2f2f467862ec9c4ddbe399f217d39077750fa9b65db5d13300d174f456f": {
+    "dois": [
+      "10.1111/1744-7917.12510"
+    ],
+    "name": "ApisOR4",
+    "species": "Acyrthosiphon pisum"
+  },
+  "e0d52b93f2fbd52bffc12c24bdd0f1f654d421d694aa766d8f96f26593edc006": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or49",
+    "species": "Locusta migratoria"
+  },
+  "e1c7d9897317105d1736384943a06513178ee02613b5bad96f505864c694b4aa": {
+    "dois": [
+      "10.1073/pnas.1704647114"
+    ],
+    "name": "Or20",
+    "species": "Harpegnathos saltator"
+  },
+  "e2359a27705c8f85fd98ec5d03a0fca2b9440be159624fe2239fd58e63a9d116": {
+    "dois": [
+      "10.1093/chemse/bju052"
+    ],
+    "name": "SlituOR6",
+    "species": "Spodoptera litura"
+  },
+  "e295810de8e462029b95285be4173347ee35ce01c62ff0c0bb45a3d669e4d21f": {
+    "dois": [
+      "10.1016/j.ibmb.2012.03.007"
+    ],
+    "name": "McOr3",
+    "species": "Megacyllene caryae"
+  },
+  "e44be13b76c754b1e71a352e0889ed24dac14e8717a6b0d2afb3e3d8e8c9a131": {
+    "dois": [
+      "10.1371/journal.pone.0155029"
+    ],
+    "name": "HassOR12",
+    "species": "Helicoverpa assulta"
+  },
+  "e49b0665af8cd7a303f94724df824a092026e28364b8a93608384d068d24cfef": {
+    "dois": [
+      "10.1016/j.cub.2023.12.057"
+    ],
+    "name": "HparOR16",
+    "species": "Holotrichia parallela"
+  },
+  "e4c54f9d6e42b71b69f9df65ddf494508aaef4252e09f9269fef5ab07aff388b": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or83",
+    "species": "Locusta migratoria"
+  },
+  "e66d2d2be8ecc49e6c7a7233d947536ebeedba2cbf9bc7e5084a85d0592fd575": {
+    "dois": [
+      "10.1016/j.neuron.2005.01.025"
+    ],
+    "name": "Or85e",
+    "species": "Drosophila melanogaster"
+  },
+  "e6b71eff3c4bf0ace9e247a420b1676f58236bd425d2cfe381b099aac2c1944c": {
+    "dois": [
+      "10.1093/molbev/msab218"
+    ],
+    "name": "Or23",
+    "species": "Ips typographus"
+  },
+  "e778892f0b5362841dd66bf4db644bb25cc655b7e459723644c4916b16c1e471": {
+    "dois": [
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050"
+    ],
+    "name": "Or47b",
+    "species": "Drosophila melanogaster"
+  },
+  "e7d800d39861354a66f98f0db70962497a73845d824966e65f1a5493483bd8e7": {
+    "dois": [
+      "10.1007/s10886-020-01196-0"
+    ],
+    "name": "OnubOR6 [E]",
+    "species": "Ostrinia nubilalis"
+  },
+  "e9ee4ebe8cf147d82a3b2bb2fbcfa4e49997bc79477fd2854174d814e5697bbe": {
+    "dois": [
+      "10.1002/neu.20333",
+      "10.1016/S0896-6273(03)00094-1",
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050"
+    ],
+    "name": "Or22a",
+    "species": "Drosophila melanogaster"
+  },
+  "ea6318d0eb558d2374ffbfabba16e673592026868f703f19ae97542266609024": {
+    "dois": [
+      "10.1093/molbev/msab218"
+    ],
+    "name": "Or25",
+    "species": "Ips typographus"
+  },
+  "ea7f8e62abdfbbd7faaf2bfbd9768f4683dba98d657f7311faffeb30e8734699": {
+    "dois": [
+      "10.1016/j.ibmb.2013.05.009"
+    ],
+    "name": "SexiOR16",
+    "species": "Spodoptera exigua"
+  },
+  "ead7d78640e33f2047b6008f62ecd2c13e901379cb4ef0c4ccac2fe001a32179": {
+    "dois": [
+      "10.1371/journal.pone.0041653"
+    ],
+    "name": "AtraOR3",
+    "species": "Amyelois transitella"
+  },
+  "ebbcf290475f40543a1c076a6911357eeef35b4be42ef864e67736d0dd8023b4": {
+    "dois": [
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050",
+      "10.1016/j.cub.2007.02.043"
+    ],
+    "name": "Or65a",
+    "species": "Drosophila melanogaster"
+  },
+  "ed32a09a7c9ddd2653597514429208acaa6b0d15d5ce4b58be703bcb49057ba6": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or25",
+    "species": "Helicoverpa armigera"
+  },
+  "ee4796ec14097642de470be9294a199b646e4f6dcf02c891435738c64cc1b4d3": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or34",
+    "species": "Locusta migratoria"
+  },
+  "ee7c1ce89d4fa0e2c1f136776f8f0774ab516ad895fa1e44d75d8ecc7ad4ab04": {
+    "dois": [
+      "10.1016/j.ibmb.2023.104031"
+    ],
+    "name": "GmelOR4",
+    "species": "Galleria mellonella"
+  },
+  "f0b96a05256b902dfff1c4bbcabc615f33276ba639bda9af6f7c52a70eac6799": {
+    "dois": [
+      "10.3389/fphys.2022.938555"
+    ],
+    "name": "Or11",
+    "species": "Plutella xylostella"
+  },
+  "f162afe94ebe636989b7d1388268f18b557ce058ffd582e71413f3946925e12a": {
+    "dois": [
+      "10.3389/fphys.2020.00246"
+    ],
+    "name": "Or16",
+    "species": "Bactrocera minax"
+  },
+  "f2360682b770ec45a823339066a4891bcc1578e96211fce6145f0ab1f00c1874": {
+    "dois": [
+      "10.1111/mec.16494"
+    ],
+    "name": "Or9",
+    "species": "Dendroctonus ponderosae"
+  },
+  "f2c71c50f77074204bc5f1f6595ecafac52d4312dff6eb7adaae68980bc6a53e": {
+    "dois": [
+      "10.1021/acs.jafc.4c09441"
+    ],
+    "name": "PabsOR14",
+    "species": "Phthorimaea absoluta"
+  },
+  "f352b499abecb271c65faa7147a4d6b1617b127d847d27964d80dfeff24d8c7c": {
+    "dois": [
+      "10.1093/chemse/bjp010"
+    ],
+    "name": "EpOR3",
+    "species": "Epiphyas postvittana"
+  },
+  "f3f294d975a389d210aea771cddc1900e0326dba2728a018002e1142a46c0082": {
+    "dois": [
+      "10.1016/j.cell.2004.05.012",
+      "10.1016/j.cell.2006.01.050",
+      "10.1016/j.neuron.2008.06.010"
+    ],
+    "name": "Or2a",
+    "species": "Drosophila melanogaster"
+  },
+  "f462458f226a05923f79f09869748b8cd405fe6bc4c53666d6da2d3eea4135ff": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or7",
+    "species": "Helicoverpa armigera"
+  },
+  "f499be00ec8aa588d9200e66f6ee0408ddfc095f2e6082dd640c728555c5c693": {
+    "dois": [
+      "10.1093/chemse/bju052"
+    ],
+    "name": "SlituOR13",
+    "species": "Spodoptera litura"
+  },
+  "f4ed4609d8bb8a37a0c19dcf2270e345b08c51c9d7f3265e9e3b85728a8e3f03": {
+    "dois": [
+      "10.3390/ijms17081165"
+    ],
+    "name": "AlucOR46",
+    "species": "Apolygus lucorum"
+  },
+  "f5049b4af6ee27c8a28356b22cb191924788a7524323630bdd40ed207e81bd95": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or6",
+    "species": "Locusta migratoria"
+  },
+  "f5c4fed6c938bde837c2a349fdd03fa373337f3a42b6f8c04e1271cc41160e86": {
+    "dois": [
+      "10.1038/ncomms15709"
+    ],
+    "name": "Or31",
+    "species": "Spodoptera littoralis"
+  },
+  "f5d48e18da92814eb35170c0da057b804ad0b7f87c2976fd4fcaa20b9cfcf694": {
+    "dois": [
+      "10.1093/molbev/msaa300"
+    ],
+    "name": "Or60",
+    "species": "Helicoverpa armigera"
+  },
+  "f6a05ceefcc925f4281572d3fa04dfe14d02b0dac51bc83176f415eb338ceb2f": {
+    "dois": [
+      "10.1016/j.neuron.2005.04.007",
+      "10.1016/j.neuron.2008.06.010",
+      "10.1016/j.neuron.2018.12.030",
+      "10.1073/pnas.1306976110",
+      "10.1523/JNEUROSCI.6254-10.2011"
+    ],
+    "name": "Or74a",
+    "species": "Drosophila melanogaster"
+  },
+  "f90414a579cf598f909e4fc23a5229dd96a4d59bd9152a0addfe81c17a8fad78": {
+    "dois": [
+      "10.1016/j.neuron.2008.06.010",
+      "10.1016/j.neuron.2018.12.030"
+    ],
+    "name": "Or1a",
+    "species": "Drosophila melanogaster"
+  },
+  "f9627799f40296b387bc8301d7d5bca6c28082850e07316b37d007614965bbe5": {
+    "dois": [
+      "10.1016/S0896-6273(03)00094-1",
+      "10.1016/j.neuron.2008.06.010",
+      "10.1016/j.neuron.2018.12.030",
+      "10.1073/pnas.1306976110"
+    ],
+    "name": "Or42b",
+    "species": "Drosophila melanogaster"
+  },
+  "f9bf3550399db0859868ace4321a7e4a6fdab8c96e725e895fa348f03ca279f8": {
+    "dois": [
+      "10.1038/ncomms15709"
+    ],
+    "name": "Or14",
+    "species": "Spodoptera littoralis"
+  },
+  "fa4240240270ca6821ac7909dcf361546d78d3947cde05c3c19ef9e5ea630680": {
+    "dois": [
+      "10.1016/j.cub.2023.11.017"
+    ],
+    "name": "Or17",
+    "species": "Locusta migratoria"
+  },
+  "fa553332cc352755d2686b5ef718136e622fc8e30ff3bfd8ea630a9cade1b0b0": {
+    "dois": [
+      "10.1093/molbev/msx215"
+    ],
+    "name": "EsemOR3",
+    "species": "Eriocrania semipurpurella"
+  },
+  "fbf95a329eba13a31a13e01377aa975a7fe001a52b765519150491cc8e4b3cb7": {
+    "dois": [
+      "10.1016/j.neuron.2018.12.030",
+      "10.1073/pnas.1306976110"
+    ],
+    "name": "Or24a",
+    "species": "Drosophila melanogaster"
+  },
+  "fc875bc7a62798c9c205edd36cce030b660fa4ac3c576664387bf38dd9ea2c64": {
+    "dois": [
+      "10.7150/ijbs.5.319"
+    ],
+    "name": "OscaOR1",
+    "species": "Ostrinia scapulalis"
+  },
+  "ffcd82d03a42f3814d392681305590ca26fa8294ab96cca881cfbd62c07e658f": {
+    "dois": [
+      "10.1111/mec.16494"
+    ],
+    "name": "Or8",
+    "species": "Dendroctonus ponderosae"
+  }
+}

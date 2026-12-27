@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "odorscout-dual"
-version = "1.0.0"
+version = "1.0.1"
 description = "Rank candidate odorants for source-verified insect odorant receptors"
 requires-python = ">=3.11,<3.13"
 readme = "README.md"

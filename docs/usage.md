@@ -19,3 +19,5 @@ Supply one FASTA entry. The verified release accepts 200 to 1,022 standard amino
 ### Model evaluation
 
 `train` creates an independent model directory. Select it using `--model-dir` when evaluating it. `validate` rejects exact overlap with training pairs and supports exact receptor, ligand and double holdouts. Exact sequence disjointness does not imply homology separation. External performance assessment requires independently assembled data. The bundled examples do not qualify as a test set.
+
+For the original training dataset, use `odorscout-dual reproduce --data data --out paper_refit`. Both `prepare` and `train` recognize the published `training.tsv` by name and digest and require its companion files. See [reproducibility](reproducibility.md).

@@ -1,4 +1,4 @@
-# OdorScout Dual v1.0.0
+# OdorScout Dual v1.0.1
 
 **Rank candidate odorants for an insect odorant receptor.** OdorScout Dual combines full-length and pocket-level protein representations with molecular descriptors. It ranks compounds within each eligible receptor and reports how individual inputs affect its score.
 
@@ -6,10 +6,10 @@
 
 | File | Contents |
 | --- | --- |
-| **[Software package · ZIP](https://github.com/meiyang12/OdorScout-Dual/raw/refs/heads/main/downloads/OdorScout-Dual-1.0.0-software.zip)** | Start here. Includes the [Python wheel](https://github.com/meiyang12/OdorScout-Dual/raw/refs/heads/main/downloads/odorscout_dual-1.0.0-py3-none-any.whl), trained model, examples and encoder setup helper. |
-| **[Training data · ZIP](https://github.com/meiyang12/OdorScout-Dual/raw/refs/heads/main/downloads/OdorScout-Dual-1.0.0-training-data.zip)** | Labeled pairs, evidence links, data dictionary and checksums. |
+| **[Software package · ZIP](https://github.com/meiyang12/OdorScout-Dual/raw/refs/heads/main/downloads/OdorScout-Dual-1.0.1-software.zip)** | Start here. Includes the [Python wheel](https://github.com/meiyang12/OdorScout-Dual/raw/refs/heads/main/downloads/odorscout_dual-1.0.1-py3-none-any.whl), trained model, examples and encoder setup helper. |
+| **[Training data · ZIP](https://github.com/meiyang12/OdorScout-Dual/raw/refs/heads/main/downloads/OdorScout-Dual-1.0.1-training-data.zip)** | Labeled pairs, evidence links, input features, standalone refit script and reference checksums. |
 
-[Installation](#installation) · [First run](#first-run) · [Commands](#commands) · [Training data](#training-data) · [Reproducibility](docs/reproducibility.md) · [File checksums](downloads/SHA256SUMS) · [Citation](CITATION.cff)
+[Installation](#installation) · [Reproduce the paper model](#reproduce-the-paper-model) · [First run](#first-run) · [Commands](#commands) · [Training data](#training-data) · [Reproducibility](docs/reproducibility.md) · [File checksums](downloads/SHA256SUMS) · [Citation](CITATION.cff)
 
 ## What is included
 
@@ -22,7 +22,7 @@
 
 ## Installation
 
-Use **Python 3.11 or 3.12**. Extract the [software ZIP](https://github.com/meiyang12/OdorScout-Dual/raw/refs/heads/main/downloads/OdorScout-Dual-1.0.0-software.zip) and open a terminal in the folder containing `downloads/`, `examples/` and `tools/`. You do not need a GitHub account or the training dataset to run the model.
+Use **Python 3.11 or 3.12**. Extract the [software ZIP](https://github.com/meiyang12/OdorScout-Dual/raw/refs/heads/main/downloads/OdorScout-Dual-1.0.1-software.zip) and open a terminal in the folder containing `downloads/`, `examples/` and `tools/`. You do not need a GitHub account or the training dataset to run the model.
 
 <details>
 <summary>Alternatively, clone the repository</summary>
@@ -43,7 +43,7 @@ python -m venv .venv
 Activate the environment with `source .venv/bin/activate` on Linux or macOS, or `.\.venv\Scripts\Activate.ps1` in Windows PowerShell. Then run
 
 ```sh
-python -m pip install downloads/odorscout_dual-1.0.0-py3-none-any.whl
+python -m pip install downloads/odorscout_dual-1.0.1-py3-none-any.whl
 python -m pip check
 odorscout-dual --version
 ```
@@ -51,6 +51,21 @@ odorscout-dual --version
 To audit the training data, extract the training ZIP and run `python tools/verify_data.py` from its top-level folder. The same command works in a clone of the full repository.
 
 For an offline installation, obtain the dependencies and the separate encoder files on a connected machine first. The installed wheel contains the trained Dual model and a training-pair index. The complete labeled tables live in the repository under `data/`.
+
+## Reproduce the paper model
+
+The published model remains **OdorScout Dual 1.0.0**. Package 1.0.1 adds a verified training workflow and complete offline source coverage for **273 of 273 receptors**. The original labels and weights are unchanged.
+
+After installing the wheel, open the extracted **training data ZIP** at the level containing `data/` and `tools/`. A repository clone works too.
+
+```sh
+python tools/verify_data.py
+odorscout-dual reproduce --data data --out paper_refit
+```
+
+This CPU command trains all three networks from random initialization on **14,317 pairs** using the archived features. No encoder download is needed for this step. It checks every parameter and training score against the paper model after fitting. Read `paper_refit/verification.json` and use a fresh output directory for each run.
+
+In the original Linux environment all three checkpoint files matched **byte for byte**. Our Windows run gave slightly different scores but identical orderings on all 273 training panels. For strict verification, add `--require-exact`. See [tested environments and verification reports](docs/reproducibility.md) for the standalone training command and the scope of these checks.
 
 ## First run
 
@@ -74,6 +89,7 @@ The encoder runs locally. Queries must pass receptor quality and provenance chec
 | `pair` | Score one compound specified by a library InChIKey or single-compound SMILES. |
 | `batch` | Read a tab-separated query table and return each row's status. |
 | `prepare` | Check a labeled table and report its composition. |
+| `reproduce` | Refit the three paper networks on all 273 receptors and verify each checkpoint. |
 | `train` | Fit a separate model on eligible user data. |
 | `validate` | Check overlap with training data and evaluate ranking performance. |
 
@@ -128,6 +144,6 @@ The default holdout excludes identical training pairs. Use `receptor`, `ligand` 
 
 ## Reuse and citation
 
-The frozen training table is available for inspection and comparison. The historical offline registry covers 155 of its 273 receptor sequences. A complete refit through the public CLI requires additional provenance checks and has not been validated. The application library has 194 more candidates than the 4,999-compound research benchmark.
+The application library has 194 more candidates than the 4,999-compound research benchmark. The [reproducibility notes](docs/reproducibility.md) distinguish exact source coverage from the separate quality checks for new sequences.
 
 See [CITATION.cff](CITATION.cff) to cite this version. For data reuse, cite the relevant primary publications listed in the evidence table. The original code is available under the [MIT license](LICENSE). [Attribution and terms](NOTICE.md) describe the data, pretrained models and external sources separately.

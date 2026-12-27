@@ -42,7 +42,10 @@ def read_json(path):
 def verify_files(directory, files):
     for name, expected in files.items():
         with (directory / name).open("rb") as stream:
-            if hashlib.file_digest(stream, "sha256").hexdigest() != expected:
+            digest_ = hashlib.sha256()
+            for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+                digest_.update(chunk)
+            if digest_.hexdigest() != expected:
                 raise ValueError(f"Checksum mismatch: {name}")
 
 
@@ -101,6 +104,7 @@ class Dual:
             self.ligand_branches = [net.b(self.ligand_input) for net in self.networks]
         self.qc = ROOT / "qc"
         self.registry = read_json(self.qc / "registry.json")
+        self.training_sources = read_json(self.qc / "training_sources.json")
         for rid, record in verified_external().items():
             self.registry.setdefault(rid, record)
         self.orcos = read_json(self.qc / "orco.json")
@@ -285,6 +289,14 @@ class Dual:
     def provenance(self, seq, accession):
         rid = digest(seq)
         record = self.registry.get(rid)
+        # Exact matches only. The public accession lookup keeps its original scope.
+        if not record and rid in self.training_sources:
+            record = dict(
+                self.training_sources[rid],
+                accession="",
+                taxon_id="",
+                origin="iORAtlas training evidence",
+            )
         meta = {"accession": accession}
         if record and record["species"].split()[0].casefold() in VECTOR_GENERA:
             return None, "Outside_research_scope"
@@ -371,9 +383,21 @@ def cli():
         prog="odorscout-dual", description="OdorScout Dual prediction and explanation"
     )
     parser.add_argument(
-        "--version", action="version", version=f"OdorScout Dual {VERSION}"
+        "--version",
+        action="version",
+        version="OdorScout Dual 1.0.1 (paper model 1.0.0)",
     )
     commands = parser.add_subparsers(dest="command", required=True)
+    replay = commands.add_parser(
+        "reproduce", help="Refit and verify the paper model on CPU"
+    )
+    replay.add_argument("--data", type=Path, required=True)
+    replay.add_argument("--out", type=Path, required=True)
+    replay.add_argument(
+        "--require-exact",
+        action="store_true",
+        help="Exit with an error on any parameter or score difference",
+    )
     for command in ("rank", "pair"):
         sub = commands.add_parser(command)
         sub.add_argument("--fasta", type=Path, required=True)
@@ -413,6 +437,21 @@ def cli():
     if options.out.exists():
         parser.error("Output path already exists.")
     try:
+        if options.command == "reproduce":
+            from .reproduce import run
+
+            return run(options.data, options.out, options.require_exact)
+        if (
+            options.command in ("prepare", "train")
+            and options.pairs.name == "training.tsv"
+        ):
+            from .reproduce import HASHES, run, sha, audit
+
+            if sha(options.pairs) == HASHES["training.tsv"]:
+                print("Published table detected. Using archived training features.")
+                if options.command == "prepare":
+                    return audit(options.pairs.parent, options.out)
+                return run(options.pairs.parent, options.out)
         esm_manifest = read_json(options.esm_dir / "download_manifest.json")
         verify_files(
             options.esm_dir, {k: v["sha256"] for k, v in esm_manifest["files"].items()}

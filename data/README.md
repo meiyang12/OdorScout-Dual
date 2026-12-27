@@ -1,6 +1,6 @@
 # Training data
 
-Version 1.0.0 contains all 14,317 training observations after deduplication. One row corresponds to one complete protein sequence and one complete InChIKey. The order matches the training index in the installed model.
+The model 1.0.0 dataset contains all 14,317 training observations after deduplication. One row corresponds to one complete protein sequence and one complete InChIKey. The order matches the training index in the installed model.
 
 | Evidence grade | Positive | Negative | Total |
 | --- | ---: | ---: | ---: |
@@ -10,7 +10,13 @@ Version 1.0.0 contains all 14,317 training observations after deduplication. One
 
 The set covers 60 species, 273 receptors and 564 chemical structures. Of the receptors, 151 have both response classes, 41 have only negatives and 81 have only positives.
 
+## Refit the published model
+
+Use `python tools/reproduce_paper.py --data data --out paper_refit` with NumPy and PyTorch installed. See the [full procedure and verification reports](../docs/reproducibility.md).
+
 ## Files
+
+[paper_inputs.npz](paper_inputs.npz) stores four arrays. The 273 rows of `protein` contain the global ESM-2 mean followed by the mean over mapped pocket positions (1,280 columns each). Rows are keyed by `protein_ids`, the sorted sequence hashes. The 564 rows of `ligand` store 217 raw RDKit descriptors in model-manifest order, keyed by `ligand_smiles`. Only training entities are included. These matrices are the unscaled inputs to the trainable model. The [source index](../src/odorscout_dual/qc/training_sources.json) connects each sequence hash to the training name, species and DOI list.
 
 [training.tsv](training.tsv) uses UTF-8 and tab separators. The original structure field was renamed from `isomeric_smiles` to `smiles` for the CLI. The sequences, isomeric structures, ordered pair identities and binary labels are unchanged. Internal review notes and development subset flags are omitted.
 

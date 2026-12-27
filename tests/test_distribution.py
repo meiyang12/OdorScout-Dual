@@ -17,8 +17,8 @@ PACKAGE = Path(odorscout_dual.__file__).parent
 
 class DistributionTests(unittest.TestCase):
     def test_version(self):
-        self.assertEqual(version("odorscout-dual"), "1.0.0")
-        self.assertEqual(odorscout_dual.__version__, "1.0.0")
+        self.assertEqual(version("odorscout-dual"), "1.0.1")
+        self.assertEqual(odorscout_dual.__version__, "1.0.1")
 
     def test_index(self):
         result = verify(package=PACKAGE)
@@ -63,6 +63,7 @@ class DistributionTests(unittest.TestCase):
         # The offline entry check must reject an unregistered query.
         obj = Dual.__new__(Dual)
         obj.registry = {}
+        obj.training_sources = {}
         self.assertTrue(obj.provenance("A" * 300, "")[1])
 
     @unittest.skipUnless(

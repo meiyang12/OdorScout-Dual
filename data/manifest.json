@@ -1,28 +1,30 @@
 {
-  "release": "1.0.0",
-  "original_table_sha256": "da5563d5b535b4c4eb31edb149e0852b3aaf63543b7bd155290ded4f9c35810a",
-  "pair_index_sha256": "13fcf57ec65b972c6ce519f40218f9f7ef06b716e6f924464c3bbd46fb02cc30",
-  "files": {
-    "training.tsv": "f11083ddee104c36a028e6012710a2a46b02986e95c23630979321b97801c145",
-    "evidence.tsv": "655152048ac41aa721770d22c2b672342f1512c20bdc1518e2941b9c7dcb2e6c"
-  },
   "counts": {
-    "pairs": 14317,
-    "receptors": 273,
-    "species": 60,
-    "compounds": 564,
-    "positive": 1382,
-    "negative": 12935,
-    "grade": {
-      "Gold": 11182,
-      "Silver": 3135
-    },
-    "evidence": 15508,
-    "doi": 94,
     "by_source": {
       "M2iOR": 14934,
       "literature": 574
     },
-    "offline_registry_intersection": 155
-  }
+    "compounds": 564,
+    "doi": 94,
+    "evidence": 15508,
+    "grade": {
+      "Gold": 11182,
+      "Silver": 3135
+    },
+    "negative": 12935,
+    "offline_registry_intersection": 273,
+    "pairs": 14317,
+    "positive": 1382,
+    "receptors": 273,
+    "species": 60
+  },
+  "files": {
+    "evidence.tsv": "655152048ac41aa721770d22c2b672342f1512c20bdc1518e2941b9c7dcb2e6c",
+    "paper_inputs.npz": "302e1a2d9cba490c68ea038b2c3d7005ca5ada86f91df4475828782d66f51d82",
+    "training.tsv": "f11083ddee104c36a028e6012710a2a46b02986e95c23630979321b97801c145"
+  },
+  "original_table_sha256": "da5563d5b535b4c4eb31edb149e0852b3aaf63543b7bd155290ded4f9c35810a",
+  "pair_index_sha256": "13fcf57ec65b972c6ce519f40218f9f7ef06b716e6f924464c3bbd46fb02cc30",
+  "release": "1.0.1",
+  "training_sources_sha256": "3ba8a45f295acd780a9c60bfad612535a787f25ef3a54a2c56c2638faf4285db"
 }

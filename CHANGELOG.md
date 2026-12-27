@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1
+
+- Added an exact source index covering the 273 published training sequences. Kept accession, family and sequence checks for query scoring.
+- Released original training features, offline refitting and per-seed verification. Reproduced all three checkpoints byte for byte on the reference Linux runtime.
+- Kept the 1.0.0 network, trained weights, normalization, training labels and evidence unchanged.
+
 ## 1.0.0
 
 - Published the command-line implementation of OdorScout Dual with three frozen checkpoints and a library of 5,193 candidates.
