@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.npy binary
+*.npz binary
+*.pt binary
+*.tsv -text
+*.hmm -text
+*.json -text
+src/odorscout_dual/dual/network.py -text
