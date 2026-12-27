@@ -13,6 +13,9 @@ venv/
 *.tar
 *.zip
 *.whl
+!downloads/odorscout_dual-1.0.0-py3-none-any.whl
+!downloads/OdorScout-Dual-1.0.0-software.zip
+!downloads/OdorScout-Dual-1.0.0-training-data.zip
 *.sqlite*
 .idea/
 .vscode/

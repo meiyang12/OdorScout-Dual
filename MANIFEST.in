@@ -1,0 +1,7 @@
+include README.md LICENSE NOTICE.md CITATION.cff CHANGELOG.md
+recursive-include resources *.json
+recursive-include examples *.tsv *.fasta
+recursive-include tests *.py
+recursive-include tools *.py
+recursive-include data *.md *.json *.tsv
+recursive-include docs *.md

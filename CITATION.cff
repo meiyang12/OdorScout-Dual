@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the software version you used and the original publications for data you reuse."
+title: "OdorScout Dual"
+type: software
+version: "1.0.0"
+authors:
+  - name: "OdorScout Dual contributors"
+repository-code: "https://github.com/meiyang12/OdorScout-Dual"
+abstract: "A command-line tool for ranking candidate odorants within individual insect odorant receptors."
+keywords:
+  - olfaction
+  - ligand ranking
+  - insect odorant receptors

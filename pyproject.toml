@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=77,<81", "wheel>=0.45,<0.47"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "odorscout-dual"
+version = "1.0.0"
+description = "Rank candidate odorants for source-verified insect odorant receptors"
+requires-python = ">=3.11,<3.13"
+readme = "README.md"
+authors = [{name = "OdorScout Dual contributors"}]
+license-files = ["LICENSE", "NOTICE.md"]
+keywords = ["chemosensation", "ligand-ranking", "insect-olfaction"]
+dependencies = [
+    "torch==2.5.1",
+    "numpy==2.2.6",
+    "numba==0.61.2",
+    "shap==0.49.1",
+    "transformers==4.46.3",
+    "biopython==1.85",
+    "pyhmmer==0.12.3",
+    "pandas==2.2.3",
+    "rdkit==2025.9.6",
+    "scikit-learn>=1.6,<2",
+]
+
+[project.urls]
+Repository = "https://github.com/meiyang12/OdorScout-Dual"
+Issues = "https://github.com/meiyang12/OdorScout-Dual/issues"
+
+[project.scripts]
+odorscout-dual = "odorscout_dual.service:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["odorscout_dual*"]
+namespaces = true
+
+[tool.setuptools.package-data]
+odorscout_dual = ["*.npy", "*.json", "qc/*.json", "qc/*.hmm", "dual/*.pt", "dual/*.npz", "dual/*.tsv", "dual/*.json", "dual/network.py", "compat/qc/*.json"]
+
+[tool.ruff]
+target-version = "py311"
+extend-exclude = ["src/odorscout_dual/dual/network.py"]

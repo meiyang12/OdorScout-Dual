@@ -1,0 +1,86 @@
+{
+  "03f56c8066aff9f5810db9364712f192f750f798a9d3bd2dc97dcb05109ece45": {
+    "accession": "AHC55206.1",
+    "name": "PxylOR16",
+    "origin": "https://www.ncbi.nlm.nih.gov/protein/AHC55206.1",
+    "species": "Plutella xylostella",
+    "taxon_id": "51655"
+  },
+  "14ed3dc679df5ee7b3cf01fe87cd814f4e16fd07d00ca24d54fce531c6109c47": {
+    "accession": "KAK9730749.1",
+    "name": "PjapOR39",
+    "origin": "https://www.ncbi.nlm.nih.gov/protein/KAK9730749.1",
+    "species": "Popillia japonica",
+    "taxon_id": "7064"
+  },
+  "1c20aff28289b6d16165a45356eb52ed9c01fd3a676bb8cdadcc974d0c342851": {
+    "accession": "YHB70604.1",
+    "name": "AcorOR29",
+    "origin": "https://www.ncbi.nlm.nih.gov/protein/YHB70604.1",
+    "species": "Anomala corpulenta",
+    "taxon_id": "931571"
+  },
+  "24d9ddf15363734b245f4b30d0a4123a4d7773e6b560b88666549d7058a4ea73": {
+    "accession": "KAK9737131.1",
+    "name": "PjapOR42",
+    "origin": "https://www.ncbi.nlm.nih.gov/protein/KAK9737131.1",
+    "species": "Popillia japonica",
+    "taxon_id": "7064"
+  },
+  "26e95c9971ce1765a21f5b21e033309dd68b77fbf73a2edcd640ee1aa12ae0f5": {
+    "accession": "KAK9730747.1",
+    "name": "PjapOR37",
+    "origin": "https://www.ncbi.nlm.nih.gov/protein/KAK9730747.1",
+    "species": "Popillia japonica",
+    "taxon_id": "7064"
+  },
+  "2938f01167c0fb075e52834513519365ffb940c1d111ce137c85889190048ccc": {
+    "accession": "CUQ99392.1",
+    "name": "MsexOR8",
+    "origin": "https://www.ncbi.nlm.nih.gov/protein/CUQ99392.1",
+    "species": "Manduca sexta",
+    "taxon_id": "7130"
+  },
+  "475b8c6288005a16f83e68ad5da1b59429af66c0f301d9eef0902e07380c9d85": {
+    "accession": "XP_034121226.1",
+    "name": "OR67d",
+    "origin": "https://www.ncbi.nlm.nih.gov/protein/XP_034121226.1",
+    "species": "Drosophila guanche",
+    "taxon_id": "7266"
+  },
+  "80dc7b1e2a1ee0a68a70bd57565460574d08e3bd07bf217b75a8a0f887bf7560": {
+    "accession": "XP_023168146.2",
+    "name": "OR67d",
+    "origin": "https://www.ncbi.nlm.nih.gov/protein/XP_023168146.2",
+    "species": "Drosophila hydei",
+    "taxon_id": "7224"
+  },
+  "add3d4b7c891dd6f051fec193341921f05e04586826cab6e386e65c0f2639a10": {
+    "accession": "NP_648390.2",
+    "name": "OR67d",
+    "origin": "https://www.ncbi.nlm.nih.gov/protein/NP_648390.2",
+    "species": "Drosophila melanogaster",
+    "taxon_id": "7227"
+  },
+  "ba42f003f6259a1afac5c9121463861de3f3720e69bed0982016e2429038e437": {
+    "accession": "CUQ99413.1",
+    "name": "MsexOR33",
+    "origin": "https://www.ncbi.nlm.nih.gov/protein/CUQ99413.1",
+    "species": "Manduca sexta",
+    "taxon_id": "7130"
+  },
+  "dd9f8e67d0f6e1ea9e98a5d1ff73ef7c1718de7d76d7571d8515fd8a6b2b4d8b": {
+    "accession": "AKC58553.1",
+    "name": "AcorOR18",
+    "origin": "https://www.ncbi.nlm.nih.gov/protein/AKC58553.1",
+    "species": "Anomala corpulenta",
+    "taxon_id": "931571"
+  },
+  "e50342c6059720e78429df4000e36f229b49c13ca1b9bce15954e983f41c342f": {
+    "accession": "XP_002047834.1",
+    "name": "OR67d",
+    "origin": "https://www.ncbi.nlm.nih.gov/protein/XP_002047834.1",
+    "species": "Drosophila virilis",
+    "taxon_id": "7244"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "candidate_library.json": "6cd8c62040744459280af1beaa2b81e96787e041360cb4dd9c69470ea671fdaa",
+  "candidate_features.npy": "e7be4f46ba55698dc9c27b0a87d243eac4732dd8e6bbaee12b7ab963ab46dec6",
+  "qc/registry.json": "74a2039d7fb855e1a9395e6cda62e5a98c6f9ea93d30d49bba605d967246268a",
+  "qc/orco.json": "ad9d970dce2d6cd12bb32294b567367a448bacb0e1141a73819babe20629cf3a",
+  "qc/vectors.json": "5420b58688805c42d4d0199a21719fd311418b4d59123ba104c3d5ab9f450ff7",
+  "qc/p1_states.json": "787dcada7b349c0871402dfb10cba7bacf841f093b4cb750901c38b2297d88ba",
+  "qc/PF02949.hmm": "dfc722a6439bcaec1773fc0050a006e07447779c08c867faaf5f6afec5cb31d7",
+  "qc/PF08395.hmm": "2baa7a04df9fc6232231ebb5866ee965552bce1bb03904f70b2704c4705dbc5c",
+  "qc/PF13853.hmm": "f36037c924e635700e4d6a797dc40886bddf87ef0894e2142e4b1ac8af15dd2e"
+}
